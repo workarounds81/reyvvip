@@ -6052,3 +6052,11 @@ Bot: `kuETUfIT` | Exchange: Hyperliquid Perpetuals | Pair: BTC/USDC | Leverage: 
 [2026-12-28 18:50 UTC] Position open — no TP/SL trigger — continuing to monitor
 [2026-12-28 18:50 UTC] ROUTINE COMPLETE
 [2026-12-28 18:50 UTC] ============================================================
+[2026-12-29 02:51 UTC] ============================================================
+[2026-12-29 02:51 UTC] RCP1 BTC BATTLEFIELD ROUTINE | mode=auto
+[2026-12-29 02:51 UTC] BTC price: $48,887.00
+[2026-12-29 02:51 UTC] Fear & Greed: 12 — Extreme Fear
+[2026-12-29 02:51 UTC] MONITORING | SHORT | entry=62343.0 | tp=None | sl=None | now=48,887.00
+[2026-12-29 02:51 UTC] Position open — no TP/SL trigger — continuing to monitor
+[2026-12-29 02:51 UTC] ROUTINE COMPLETE
+[2026-12-29 02:51 UTC] ============================================================
